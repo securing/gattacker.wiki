@@ -52,7 +52,9 @@ Syntax example:
 node gattacker2nrf -i dump/f4b85ec06ea5.log > dump/f4b85ec06ea5.xml
 ```
 The script takes input file in GATTacker log format and outputs nRF XML file to stdout.
-Next, you can import the file to nRF Connect, and run the macro. It will be visible in nRF Connect as "gattacker replay".
+Next, you can import the file to nRF Connect, and run the macro. It will be visible in nRF Connect as "gattacker replay":
+
+<img src="https://github.com/securing/gattacker/blob/master/img/gattacker_nrf_replay.png" width="40%"> 
 
 The optional "assert value" tags (expecting specific read/notify values) are by default commented:
 
